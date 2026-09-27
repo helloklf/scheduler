@@ -8,7 +8,7 @@
   // 示例 正常的写入一个值
   ["/proc/sys/kernel/sched_boost", "1"]
   ```
-- 如果需要想要在写入数值后，将文件设为只读(0444)，可以在value前加#
+- 如果想要在写入数值后，将文件设为只读(0444)，可以在value前加#
   > 这么做主要是防止参数被第三方应用或系统再覆盖，并不影响Scene下次写入
 
   ```js
@@ -39,7 +39,7 @@
 ```
 
 
-### CPU最小频率 **`@cpu_freq_min`**
+#### CPU最小频率 **`@cpu_freq_min`**
 - 参数格式为 **@cpu_freq_min [clusterExpr] [freqExpr]**
 - 例如，我准备在省电模式下将CPU小核限制为最低300Mhz
 ```json
@@ -71,7 +71,7 @@
 
 #### GPU频率范围 `@gpu_freq`
 - 参数格式为 **@gpu_freq [freqExpr] [freqExpr]**
-- 例如，我准备在省电模式下将GPU最大频率限制500Mhz
+- 例如，我准备在省电模式下将GPU最大频率限制为500Mhz
 ```json
 {
   "schemes": {
@@ -101,7 +101,7 @@
 
 #### GPU最大频率 **`@gpu_freq_max`**
 - 参数格式为 **@gpu_freq_max [freqExpr]**
-- 例如，我准备在省电模式下将GPU最膏限制为最高300Mhz
+- 例如，我准备在省电模式下将GPU频率限制为最高400Mhz
 ```json
 {
   "schemes": {

@@ -44,12 +44,10 @@
       "air.tv.douyu.android",
       "com.douyu.rush",
       "com.youku.phone",
-      "org.telegram.messenger",
       "com.hunantv.imgo.activity",
 
       "cn.cntvhd",
       "com.gitvdemo.video",
-      "com.hunantv.imgo.activity",
       "com.ktcp.video",
       "tv.danmaku.bilibilihd",
       "com.qiyi.video.pad"
@@ -189,7 +187,6 @@
       "com.oplus.camera",
       "com.samsung.agc.gcam84",
       "com.mediatek.expert.mtkcamhelper",
-      "org.codeaurora.snapcam",
       "com.meizu.media.camera"
     ],
     "category": "Camera"
@@ -266,7 +263,7 @@
       "com.futuremark.dmandroid.application",
       "com.glbenchmark.glbenchmark27",
       "com.antutu.benchmark.full",
-      " com.tellusim.GravityMark",
+      "com.tellusim.GravityMark",
 
       "com.miui.weather2",
       "com.miui.personalassistant",

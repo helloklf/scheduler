@@ -59,7 +59,7 @@
   | fast | fps |
   | pedestal | boost |
 
-> freq 参数格式为 [BigMaxFreq, MiddleMaxFreq, MiddleOffset]，FAS默认采取大核中核同频策略，但有些时候大核中核所需的性能并不相同，同频策略会造成一些浪费。而MiddleOffset的作用就是，设定中核应该比大核的频率低(或高)多少个个级别
+> freq 参数格式为 [BigMaxFreq, MiddleMaxFreq, MiddleOffset]，FAS默认采取大核中核同频策略，但有些时候大核中核所需的性能并不相同，同频策略会造成一些浪费。而MiddleOffset的作用就是，设定中核应该比大核的频率低(或高)多少个级别
 
 - mode 可选值
 
@@ -78,7 +78,7 @@
   | big_min_freq | 大核频率下限 | int |
   | middle_min_freq | 中核频率下限 | int |
   | middle_optimum_freq | 中核最佳频率 | int |
-  | lower_freq | 低频接线 | int |
+  | lower_freq | 低频界限 | int |
 
 
 > **big_min_freq**, **middle_min_freq**: 大核、中核频率下限。适当提高频率下限有助于减少频率和帧率波动，用极少的功耗换更平稳的帧率

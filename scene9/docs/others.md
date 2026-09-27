@@ -63,7 +63,7 @@
 - 允许指定两个或更多值，实现调速器优选（仅限Scene7.0+）
 ```js
 // 指定单个调速器
-["@governor", "shchedutil"]
-// 如果设备支持walt则用walt，不支持则用用shchedutil
-["@governor", "walt", "shchedutil"]
+["@governor", "schedutil"]
+// 如果设备支持walt则用walt，不支持则用schedutil
+["@governor", "walt", "schedutil"]
 ```
